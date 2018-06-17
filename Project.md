@@ -9,28 +9,29 @@ FoodHusky is a food delivery app serving three kinds of users - customers, resta
 
 
 - 3 Domain objects  
-... Restaurant, Order, Menu, Item, Review 
+&nbsp;&nbsp;&nbsp;Restaurant, Order, Menu, Item, Review 
 - 3 Human users  
-... Customer, Manager, Delivery Staff
+&nbsp;&nbsp;&nbsp;Customer, Manager, Delivery Staff
 - 3 goals user can accomplish  
-... Search Restaurant
-... Order food
-... Provide Review
-For each user: 2 relation with other users
-	Customer: Customer follows customer
-			Customer rates Delivery staff
-	Manager: Manager hires staff
-			Manager hires manager			
-Delivery Staff: Staff reports manager
-		Staff delivers orders to Customers
-For each user: 2 relation with domain objects
-	Customer: Customer creates Review
-			Customer places Order
-			Customer cancels Order
-	Manager: Manager manages Restaurants
-			Manager uploads Menu			
-Delivery Staff: Staff delivers Orders
-		Staff picks Orders from Restaurants
+&nbsp;&nbsp;&nbsp;Search Restaurant  
+&nbsp;&nbsp;&nbsp;Order food  
+&nbsp;&nbsp;&nbsp;Provide Review  
+
+For each user: 2 relation with other users  
+&nbsp;&nbsp;&nbsp;_Customer:_ Customer follows customer  
+&nbsp;&nbsp;&nbsp;Customer rates Delivery staff  
+&nbsp;&nbsp;&nbsp;_Manager:_ Manager hires staff  
+&nbsp;&nbsp;&nbsp;Manager hires manager  
+&nbsp;&nbsp;&nbsp;_Delivery Staff:_ Staff reports manager  
+&nbsp;&nbsp;&nbsp;Staff delivers orders to Customers  
+For each user: 2 relation with domain objects  
+&nbsp;&nbsp;&nbsp;_Customer:_ Customer creates Review  
+&nbsp;&nbsp;&nbsp;Customer places Order  
+&nbsp;&nbsp;&nbsp;Customer cancels Order  
+&nbsp;&nbsp;&nbsp;_Manager:_ Manager manages Restaurants  
+&nbsp;&nbsp;&nbsp;Manager uploads Menu  
+&nbsp;&nbsp;&nbsp;_Delivery Staff:_ Staff delivers Orders  
+&nbsp;&nbsp;&nbsp;Staff picks Orders from Restaurants
 	
 ### API
 
