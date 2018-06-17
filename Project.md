@@ -10,6 +10,8 @@ HuskyEats is a food delivery app serving three kinds of users - customers, resta
 
 - 3 Domain objects  
 &nbsp;&nbsp;&nbsp;Restaurant, Order, Menu, Item, Review 
+- Anonymous user
+- Admin user
 - 3 Human users  
 &nbsp;&nbsp;&nbsp;Customer, Manager, Delivery Staff
 - 3 goals user can accomplish  
