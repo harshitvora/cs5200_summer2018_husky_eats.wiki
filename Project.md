@@ -24,6 +24,7 @@ For each user: 2 relation with other users
 &nbsp;&nbsp;&nbsp;Manager hires manager  
 &nbsp;&nbsp;&nbsp;_Delivery Staff:_ Staff reports manager  
 &nbsp;&nbsp;&nbsp;Staff delivers orders to Customers  
+
 For each user: 2 relation with domain objects  
 &nbsp;&nbsp;&nbsp;_Customer:_ Customer creates Review  
 &nbsp;&nbsp;&nbsp;Customer places Order  
