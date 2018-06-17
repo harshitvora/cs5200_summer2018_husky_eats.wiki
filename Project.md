@@ -36,14 +36,7 @@ Delivery Staff: Staff delivers Orders
 
 **Grubhub / Yelp / Foursquare**
 
-	This API will be used to retrieve restaurant data such as:
-	Menus
-	Address
-	Hours
-	Cuisine types
-	Contact details
-	Price level.
-This information can be used to display a restaurant page. The app allows a user to search for food delivery options from local restaurants.Users can search by type of food to discover convenient local bites. The API will be used to update restaurant information such as addresses, hours, and cuisine types. The API will also be used to retrieve menu information from a database of 10,000+ restaurants. 
+This API will be used to retrieve restaurant data such as: Menus, address, hours, cuisine types, contact details, price level. This information can be used to display a restaurant page. The app allows a user to search for food delivery options from local restaurants.Users can search by type of food to discover convenient local bites. The API will be used to update restaurant information such as addresses, hours, and cuisine types. The API will also be used to retrieve menu information from a database of 10,000+ restaurants. 
 
 **Google maps**
 
