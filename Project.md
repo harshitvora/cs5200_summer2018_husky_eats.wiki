@@ -8,10 +8,10 @@ FoodHusky is a food delivery app serving three kinds of users - customers, resta
 
 
 
-3 Domain objects
-	Restaurant, Order, Menu, Item, Review 
-3 Human users
-	Customer, Manager, Delivery Staff
+- 3 Domain objects  
+...Restaurant, Order, Menu, Item, Review 
+- 3 Human users  
+...Customer, Manager, Delivery Staff
 3 goals user can accomplish
 	Search Restaurant
 Order food
