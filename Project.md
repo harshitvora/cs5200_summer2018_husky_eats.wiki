@@ -47,4 +47,4 @@ This information can be used to display a restaurant page. The app allows a user
 
 **Google maps**
 
-This API will be used to display the location information. The customer can set his location and can view the delivery person’s location. The delivery person can update his location and see the customer’s location. These features will use the Google maps API.
+The Google Maps API lets a user customize maps with their own content and imagery for display on web pages and mobile devices. This API can be used to display a map of some geographic location. This API will be used to display the location information of a user. Our app allows a customer to set his delivery location and view the delivery person’s location. The delivery person can update his location and see the customer’s delivery location. These features will use the Google maps API.
