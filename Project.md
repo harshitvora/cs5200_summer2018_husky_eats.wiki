@@ -37,7 +37,7 @@ For each user: 2 relation with domain objects
 
 **Grubhub / Yelp / Foursquare**
 
-This API will be used to retrieve restaurant data such as: Menus, address, hours, cuisine types, contact details, price level. This information can be used to display a restaurant page. The app allows a user to search for food delivery options from local restaurants.Users can search by type of food to discover convenient local bites. The API will be used to update restaurant information such as addresses, hours, and cuisine types. The API will also be used to retrieve menu information from a database of 10,000+ restaurants. 
+This API provides access to a dataset of restaurants and interesting details about these places. It provides restaurant information such as :  Menus, Address, Hours, Cuisine types, Contact details, Price level. It also provides retrieve based on search criterias such as location, cuisine and other such information. This API will be used to provide the user with a search functionality to help him pick a restaurant. Restaurant information will be used to display a restaurant page. This will allow a user to search for food delivery options from local restaurants. Users will also be able to search by type of food to discover convenient local bites. The API will be used to keep track of restaurant information such as addresses, hours, and cuisine types. The API will also be used to retrieve menu information from a database of 10,000+ restaurants. 
 
 **Google maps**
 
