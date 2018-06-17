@@ -1,6 +1,6 @@
 ### Problem statement
 
-To create a food delivery app that can act as a central platform for customers, restaurant managers/owners and delivery staff to place orders and fulfill them. The app should provide users an easy way to pick restaurants based on their preferences, order food and track their orders. The app should also act as a easy to use tool for restaurant owners and delivery staff to fulfil these orders in a timely fashion.
+To create a food delivery app that can act as a central platform for customers, restaurant managers/owners and delivery staff to place orders and fulfill them. The app should provide users an easy way to pick restaurants based on their preferences, order food and track their orders. The app should also act as an easy to use tool for restaurant owners and delivery staff to fulfill these orders in a timely fashion.
 
 ### Solution
 
@@ -40,8 +40,8 @@ For each user: 2 relation with domain objects
 
 **Grubhub / Yelp / Foursquare**
 
-This API provides access to a dataset of restaurants and interesting details about these places. It provides restaurant information such as :  Menus, Address, Hours, Cuisine types, Contact details, Price level. It also provides retrieve based on search criterias such as location, cuisine and other such information. This API will be used to provide the user with a search functionality to help him pick a restaurant. Restaurant information will be used to display a restaurant page. This will allow a user to search for food delivery options from local restaurants. Users will also be able to search by type of food to discover convenient local bites. The API will be used to keep track of restaurant information such as addresses, hours, and cuisine types. The API will also be used to retrieve menu information from a database of 10,000+ restaurants. 
+This API provides access to a dataset of restaurants and interesting details about these places. It provides restaurant information such as :  Menus, Address, Hours, Cuisine types, Contact details, Price level. It also provides information retrieved based on search criteria such as location, cuisine and other such information. This API will be used to provide the user with a search functionality to help him pick a restaurant. Restaurant information will be used to display a restaurant page. This will allow a user to search for food delivery options from local restaurants. Users will also be able to search by type of food to discover convenient local bites. The API will be used to keep track of restaurant information such as addresses, hours, and cuisine types. The API will also be used to retrieve menu information from a database of 10,000+ restaurants. 
 
 **Google maps**
 
-The Google Maps API lets a user customize maps with their own content and imagery for display on web pages and mobile devices. This API can be used to display a map of some geographic location. This API will be used to display the location information of a user. Our app allows a customer to set his delivery location and view the delivery person’s location. The delivery person can update his location and see the customer’s delivery location. These features will use the Google maps API.
+The Google Maps API lets a user customize maps with their own content and imagery for display on web pages and mobile devices. This API can be used to display a map of some geographic location. This API will be used to display the location information of a user. Our app allows a customer to set his delivery location and view the delivery person’s location. The delivery person can update his location and see the customer’s (delivery) location. These features will use the Google maps API.
