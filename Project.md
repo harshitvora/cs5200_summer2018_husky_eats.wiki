@@ -1,8 +1,8 @@
-# Problem statement
+### Problem statement
 
 To create a food delivery app that can act as a central platform for customers, restaurant managers/owners and delivery staff to place orders and fulfill them. The app should provide users an easy way to pick restaurants based on their preferences, order food and track their orders. The app should also act as a easy to use tool for restaurant owners and delivery staff to fulfil these orders in a timely fashion.
 
-# Solution
+### Solution
 
 FoodHusky is a food delivery app serving three kinds of users - customers, restaurant managers and delivery staff. Customers using this app can search for specific restaurants, or search recommendations based on location and cuisine. They can look at restaurant details, food menus and ratings by other customers. The customers can then create an order, based on their selection of dishes. The customers can select the location where the food has to be delivered and track the delivery status of their order. On successful delivery they can tip and rate the delivery person. A manager using this app can manage the restaurant page and manage delivery staff. Delivery staff can view all the orders he has to deliver. He can view the delivery location where the order has to be delivered. Through the app he can also update the status of the delivery. 
 
@@ -32,7 +32,7 @@ For each user: 2 relation with domain objects
 Delivery Staff: Staff delivers Orders
 		Staff picks Orders from Restaurants
 	
-# API
+### API
 
 **Grubhub / Yelp / Foursquare**
 
