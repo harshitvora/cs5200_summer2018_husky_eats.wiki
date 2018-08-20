@@ -1,1 +1,1 @@
-.
+https://huskyeats.herokuapp.com/#!/
